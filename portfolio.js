@@ -5,10 +5,12 @@
     { url: 'alphaclaw-launch.html' },
     { url: 'law-ai.html' },
     { url: 'alpha-618.html' },
+    { url: 'pet-festival.html' },
+    { url: 'heartbeat-festival.html' },
+    { url: 'music-plan.html' },
     { url: 'guagua.html' },
     { url: 'furry-island.html' },
-    { url: 'pet-festival.html' },
-    { url: 'music-plan.html' }
+    { url: 'lu-hood.html' }
   ];
 
   const root = document.documentElement;
